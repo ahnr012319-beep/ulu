@@ -1,0 +1,170 @@
+@charset "utf-8";
+
+*,
+::before,
+::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+body {
+    font-family: Rockwell;
+    font-size: 16px;
+    color: #ffffff;
+    line-height: 1;
+    background-color: #a6d3e8;
+}
+
+img {
+    max-width: 100%;
+}
+/* header設定 */
+ .header-inner {
+    max-width: 1800px;
+    height: 110px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 40px;
+    padding-right: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-inner h1  {
+    font-size: 55px;
+    font-family: Clarendon;
+}
+
+.header_site_menu  ul{
+    display: flex;
+}
+
+.header_site_menu li {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.first-view {
+    background-image: url(../images/top.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+.first-view-text h3 {
+    font-size: 45px;
+    font-family: ＤＦＰ細丸ゴシック体;
+
+}
+
+.first-view-text {
+    max-width: 1600px;
+    height: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 40px;
+    padding-right: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 25px;
+    font-family: ＤＦＰ細丸ゴシック体;
+    text-align: center;
+}
+
+
+
+/* mainの設定 */
+/* LINEUP */
+.main h2 {
+    font-size: 50px;
+    font-family: Baskerville;
+    margin: 30px 50px 20px;
+    color: #a2a2a2;
+}
+
+.item-list {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px 60px; 
+   
+}
+
+.item-list li {
+    flex-shrink: 0;
+    width: 260px;
+    margin-left: 75px;
+}
+
+.item-list img {
+    transition-duration: 0.2s;
+}
+
+.item-list img:hover {
+    transform: scale(1.05);
+}
+
+.item-list dt {
+    margin:10px 0 10px;
+}
+
+/* NEWS */
+.news-moji-body div {
+    font-family: 游ゴシック体 Pr6N M,serif;;
+    color: #fff;
+    display: flex;
+    gap: 2rem;
+    width: 80%;
+    margin: 0 auto;
+    letter-spacing: .08rem;
+    padding: 2.2rem 0;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+
+.news-moji-body div :hover {
+    background-color: #a2a2a2;
+}
+
+.gazou img {
+    width: 100%;    
+}
+
+/* footerの設定 */
+
+.footer_LINK {
+    color: #a2a2a2;
+    background-color: #fff;
+    font-family:小塚ゴシック Pr6N;
+    font-size: 15px;
+    padding: 80px 0 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer {
+    margin-bottom: 10px ;
+}
+
+.list {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    font-size: 14px;
+    text-align: center;
+}
+
